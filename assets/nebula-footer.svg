@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="100" viewBox="0 0 1000 100">
+ <defs><linearGradient id="bg"><stop stop-color="#171329"/><stop offset=".5" stop-color="#493568"/><stop offset="1" stop-color="#171329"/></linearGradient></defs>
+ <rect x="1" y="1" width="998" height="98" rx="20" fill="url(#bg)" stroke="#B78CF4" stroke-opacity=".4"/>
+ <g fill="#E8B0F5"><circle cx="55" cy="30" r="2"><animate attributeName="opacity" values=".1;1;.1" dur="3s" repeatCount="indefinite"/></circle><circle cx="931" cy="70" r="2.5"><animate attributeName="opacity" values="1;.1;1" dur="2.5s" repeatCount="indefinite"/></circle></g>
+ <text x="500" y="44" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="700" fill="#F5EAFE">Code with purpose. Create with curiosity.</text>
+ <text x="500" y="70" text-anchor="middle" font-family="monospace" font-size="13" fill="#D4B8FA">THANKS FOR STOPPING BY ♡</text>
+</svg>
