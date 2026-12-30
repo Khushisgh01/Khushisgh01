@@ -1,232 +1,143 @@
-<!-- ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ -->
-<!--         GITHUB PROFILE README — KHUSHI | DARK CYBER          -->
-<!-- ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ -->
+<!--
+  Khushi · Developer Profile
+  Theme: Midnight Orchid | GitHub-compatible Markdown
+--><div align="center">  <img width="100%" alt="Khushi — Software Engineering & AI" src="https://capsule-render.vercel.app/api?type=waving&height=245&color=0:171329,50:51408A,100:B58AF5&section=header&text=Khushi&fontColor=FFFFFF&fontSize=85&fontAlignY=38&desc=SOFTWARE%20ENGINEERING%20%20%E2%80%A2%20%20APPLIED%20AI&descSize=16&descAlignY=61&animation=fadeIn"/>  <img alt="Incoming SDE Intern at American Express, developer and open-source enthusiast" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1300&color=A78BFA&center=true&vCenter=true&width=650&height=40&lines=Incoming+SDE+Intern+%40+American+Express;Full-Stack+Developer+%7C+AI+%26+Computer+Vision;Open+Source+Enthusiast;Learning.+Building.+Giving+back." />  <a href="https://www.linkedin.com/in/khushi-260785323/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-51408A?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="mailto:khushisarrojj@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-51408A?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="https://github.com/Khushisgh01?tab=repositories"><img alt="Repositories" src="https://img.shields.io/badge/Explore_my_work-211B36?style=for-the-badge&logo=github&logoColor=white"/></a>
+  
 
-# Hi there, I'm Khushi <img align="right" alt="GIF" height="160px" src="https://mir-s3-cdn-cf.behance.net/project_modules/disp/601014116770475.6068beff4640a.gif" />
 
-<!-- ============ HEADER BANNER ============ -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,40:00ff41,100:0d0d0d&height=200&section=header&text=Khushi&fontSize=80&fontColor=00ff41&fontAlignY=38&desc=Full%20Stack%20Dev%20%7C%20AI%2FML%20%7C%20Computer%20Vision%20%7C%20Builder&descAlignY=58&descSize=17&descColor=39ff14&animation=twinkling" width="100%"/>
-</p>
+  <img alt="IGDTUW, class of 2028" src="https://img.shields.io/badge/IGDTUW-Class_of_2028-B58AF5?style=flat-square&labelColor=211B36"/>
+  <img alt="CGPA 9.62 out of 10" src="https://img.shields.io/badge/CGPA-9.62%2F10-B58AF5?style=flat-square&labelColor=211B36"/>
+  <img alt="Profile views" src="https://komarev.com/ghpvc/?username=Khushisgh01&label=Profile+views&color=8B5CF6&style=flat-square"/>  
 
-<!-- ============ TYPING ANIMATION ============ -->
-<p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&pause=1000&color=00FF41&center=true&vCenter=true&width=650&height=50&lines=%3E+Hey+there!+I'm+Khushi+%F0%9F%91%BE;%3E+B.Tech+CSE+%28AI%29+%40+IGDTUW+%7C+CGPA%3A+9.62%2F10;%3E+Full+Stack+Dev+%2B+AI%2FML+Engineer;%3E+Automation+Intern+%40+GAIL+%7C+Research+Intern+%40+DRDO+SAG+Lab+%F0%9F%94%AC;%3E+Top+1+%40+Snowscript+WoC+%7C+Top+17+%40+Hackground+India;%3E+Building+things+that+actually+matter+%F0%9F%9A%80;%3E+while(alive)+%7B+learn()%3B+build()%3B+repeat()%3B+%7D" alt="Typing SVG" />
-  </a>
-</p>
 
-<!-- ============ BADGES ============ -->
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Khushisgh01&label=PROFILE+VIEWS&color=00ff41&style=for-the-badge" alt="Profile Views" />
-  <img src="https://img.shields.io/badge/CGPA-9.62%2F10-00ff41?style=for-the-badge&labelColor=0d0d0d" alt="CGPA" />
-  <img src="https://img.shields.io/badge/STATUS-BUILDING-00ff41?style=for-the-badge&labelColor=0d0d0d&logo=statuspage" alt="Status" />
-  <img src="https://img.shields.io/badge/DRDO-RESEARCH%20INTERN-00ff41?style=for-the-badge&labelColor=0d0d0d" alt="DRDO" />
-  <img src="https://img.shields.io/badge/GAIL-AUTOMATION%20INTERN-00ff41?style=for-the-badge&labelColor=0d0d0d" alt="GAIL" />
-</p>
-
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/colored.png" width="100%">
-
-<!-- ═══════════════════════════════════════════ -->
-<!--  ABOUT ME                                    -->
-<!-- ═══════════════════════════════════════════ -->
-
-## 👩‍💻 About Me
-
-I'm a B.Tech CSE (AI) student at IGDTUW who likes building things end-to-end — from computer-vision pipelines to full-stack apps — and then shipping them for real people to use.
-
+  <b>Engineering thoughtful solutions at the intersection of software and AI.</b>
+</div>✦ About me
+I'm a third-year B.Tech Computer Science & Engineering (AI) student at IGDTUW. I enjoy building end-to-end applications, exploring computer vision, solving engineering challenges, and contributing to open source.
 <table>
 <tr>
 <td width="50%" valign="top">
+🎓 Education
 
-**🎓 Education**
-B.Tech CSE (AI), IGDTUW · 2024–2028
-CGPA: **9.62 / 10.0** 🔥
-
-**📍 Focus**
-Full-Stack Development + AI/ML
-
+Indira Gandhi Delhi Technical University for Women
+B.Tech CSE (AI) · 2024–2028
+CGPA: 9.62 / 10
 </td>
 <td width="50%" valign="top">
-
-**🚀 Currently**
-Levelling up in DSA + AI/ML
-
-**🧭 Open to**
-Internships & research collaborations
-
+🌱 Current focus
+- Data structures & algorithms
+- Backend and full-stack engineering
+- Applied AI & open-source contributions
 </td>
 </tr>
-</table>
-
-### 💼 Experience
-
-| Role | Organization | Duration |
-|---|---|---|
-| ⚙️ **Automation Intern** | GAIL (Gas Authority of India Ltd.) | Jun – Jul 2026 |
-| 🔬 **Research Intern** | DRDO – SAG Lab | Jan – Feb 2026 |
-| 🧠 **Full-Stack AI Intern** | IGDTUW | Summer 2025 |
-
-- **GAIL** — Built a Bank Guarantee validation prototype in Python (PyMuPDF, Tesseract OCR, RapidFuzz), scoring 35+ compliance checks across digital & scanned PDFs.
-- **DRDO – SAG Lab** — Designed a hallucination-benchmarking pipeline using YOLOv8 + Vision Transformers on 20,000+ images, identifying a 51.9% hallucination rate at 81.1% confidence.
-- **IGDTUW** — Built a React.js mental wellness platform (mood journaling, guided exercises, crisis support) with Groq API-powered sentiment analysis.
-
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/colored.png" width="100%">
-
-<!-- ═══════════════════════════════════════════ -->
-<!--  TECH STACK                                  -->
-<!-- ═══════════════════════════════════════════ -->
-
-## 🛠️ Tech Arsenal
-
-**⚡ Languages**
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=java,js,ts,python,html,css&theme=dark&perline=6" />
-</p>
-
-**🧩 Frameworks, Libraries & Design**
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=react,nodejs,express,flask,vite,tailwind,bootstrap&theme=dark&perline=7" />
-</p>
-<p align="left">
-  <img src="https://img.shields.io/badge/REST%20APIs-00ff41?style=for-the-badge&labelColor=0d0d0d" />
-  <img src="https://img.shields.io/badge/MVC-00ff41?style=for-the-badge&labelColor=0d0d0d" />
-</p>
-
-**🗃️ Databases & Cloud**
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=mongodb,mysql,supabase,cloudinary&theme=dark&perline=4" />
-</p>
-
-**🤖 AI / ML & Computer Vision**
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=opencv&theme=dark&perline=6" />
-  <img src="https://img.shields.io/badge/YOLOv8-00ff41?style=for-the-badge&labelColor=0d0d0d" />
-  <img src="https://img.shields.io/badge/Vision%20Transformers-00ff41?style=for-the-badge&labelColor=0d0d0d" />
-  <img src="https://img.shields.io/badge/FaceRecognition-39ff14?style=for-the-badge&labelColor=0d0d0d" />
-  <img src="https://img.shields.io/badge/Resemblyzer-39ff14?style=for-the-badge&labelColor=0d0d0d" />
-  <img src="https://img.shields.io/badge/Dlib-39ff14?style=for-the-badge&labelColor=0d0d0d" />
-  <img src="https://img.shields.io/badge/Tesseract%20OCR-00ff41?style=for-the-badge&labelColor=0d0d0d" />
-  <img src="https://img.shields.io/badge/PyMuPDF-00ff41?style=for-the-badge&labelColor=0d0d0d" />
-  <img src="https://img.shields.io/badge/Groq%20API-39ff14?style=for-the-badge&labelColor=0d0d0d" />
-</p>
-
-**🚀 DevOps & Tools**
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,figma,vscode&theme=dark&perline=7" />
-</p>
-
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/colored.png" width="100%">
-
-<!-- ═══════════════════════════════════════════ -->
-<!--  PROJECTS                                    -->
-<!-- ═══════════════════════════════════════════ -->
-
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/colored.png" width="100%">
-
-<!-- ═══════════════════════════════════════════ -->
-<!--  SNAKE ANIMATION                             -->
-<!-- ═══════════════════════════════════════════ -->
-
-## 🐍 Snake Eating My Contributions
-
+</table>✦ Experience
+<table>
+<tr>
+<td width="22%" align="center"><img height="30" alt="American Express" src="https://img.shields.io/badge/AMEX-00639D?style=for-the-badge&logo=americanexpress&logoColor=white"/></td>
+<td><b>Incoming Software Development Engineer Intern</b><br/>American Express · Summer 2027</td>
+</tr>
+<tr>
+<td align="center"><img height="30" alt="GAIL" src="https://img.shields.io/badge/GAIL-51408A?style=for-the-badge"/></td>
+<td><b>Automation Intern</b> · Jun–Jul 2026<br/>Built a Python-based bank guarantee validation prototype covering <b>35+ compliance checks</b> across digital and scanned PDFs.</td>
+</tr>
+<tr>
+<td align="center"><img height="30" alt="DRDO" src="https://img.shields.io/badge/DRDO-51408A?style=for-the-badge"/></td>
+<td><b>Research Intern — SAG Lab</b> · Jan–Feb 2026<br/>Designed a hallucination-benchmarking pipeline using YOLOv8 and Vision Transformers on <b>20,000+ images</b>.</td>
+</tr>
+<tr>
+<td align="center"><img height="30" alt="IGDTUW" src="https://img.shields.io/badge/IGDTUW-51408A?style=for-the-badge"/></td>
+<td><b>Full-Stack AI Intern</b> · Summer 2025<br/>Built an AI-powered mental wellness platform with React and Groq API-powered sentiment analysis.</td>
+</tr>
+</table>✦ Selected work
+<table>
+<tr>
+<td width="50%" valign="top">🧠 MindfulSpace
+AI-powered mental wellness dashboard with mood journaling, guided exercises and sentiment analysis.
+<img alt="React, JavaScript" src="https://skillicons.dev/icons?i=react,js&theme=dark"/>
+<br/>
+<sub>React · Groq API · Full-stack development</sub></td>
+<td width="50%" valign="top">📑 Document Compliance Automation
+Python-based bank guarantee validation, OCR and fuzzy matching for 35+ compliance checks.
+<img alt="Python" src="https://skillicons.dev/icons?i=python&theme=dark"/>
+<br/>
+<sub>Python · PyMuPDF · Tesseract · RapidFuzz</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top">🔬 Vision AI Research
+Built a hallucination-benchmarking pipeline on 20,000+ images using object detection and vision transformers; reported a 51.9% hallucination rate at 81.1% confidence in the study.
+<img alt="Python and OpenCV" src="https://skillicons.dev/icons?i=python,opencv&theme=dark"/>
+<br/>
+<sub>YOLOv8 · Vision Transformers · Evaluation</sub></td>
+<td width="50%" valign="top">🌐 Open source
+Exploring real-world codebases, identifying bugs and learning through community collaboration.
+<img alt="Git and GitHub" src="https://skillicons.dev/icons?i=git,github&theme=dark"/>
+<br/>
+<a href="https://github.com/apache/pulsar/issues/28443">Apache Pulsar · Reported CLI issue #28443</a></td>
+</tr>
+</table>✦ Technology stack
+<div align="center">Languages
+<img alt="Java, Python, JavaScript, TypeScript, HTML and CSS" src="https://skillicons.dev/icons?i=java,python,js,ts,html,css&theme=dark"/>
+Frontend & Backend
+<img alt="React, Node.js, Express, Flask, Vite, Tailwind CSS and Bootstrap" src="https://skillicons.dev/icons?i=react,nodejs,express,flask,vite,tailwind,bootstrap&theme=dark&perline=7"/>
+Databases & Services
+<img alt="MongoDB, MySQL, Supabase and Cloudinary" src="https://skillicons.dev/icons?i=mongodb,mysql,supabase&theme=dark"/>
+<br/>
+<img alt="Cloudinary" src="https://img.shields.io/badge/Cloudinary-51408A?style=flat-square&logo=cloudinary&logoColor=white"/>
+<img alt="REST APIs" src="https://img.shields.io/badge/REST_APIs-51408A?style=flat-square"/>
+<img alt="MVC" src="https://img.shields.io/badge/MVC-51408A?style=flat-square"/>
+AI, Computer Vision & Document Processing
+<img alt="OpenCV" src="https://skillicons.dev/icons?i=opencv&theme=dark"/>
+<br/>
+<img alt="YOLOv8" src="https://img.shields.io/badge/YOLOv8-51408A?style=flat-square"/>
+<img alt="Vision Transformers" src="https://img.shields.io/badge/Vision_Transformers-51408A?style=flat-square"/>
+<img alt="OpenCV" src="https://img.shields.io/badge/OpenCV-51408A?style=flat-square"/>
+<img alt="Groq API" src="https://img.shields.io/badge/Groq_API-51408A?style=flat-square"/>
+<br/>
+<img alt="Tesseract OCR" src="https://img.shields.io/badge/Tesseract_OCR-7960B8?style=flat-square"/>
+<img alt="PyMuPDF" src="https://img.shields.io/badge/PyMuPDF-7960B8?style=flat-square"/>
+<img alt="Face Recognition" src="https://img.shields.io/badge/Face_Recognition-7960B8?style=flat-square"/>
+<img alt="Resemblyzer" src="https://img.shields.io/badge/Resemblyzer-7960B8?style=flat-square"/>
+<img alt="Dlib" src="https://img.shields.io/badge/Dlib-7960B8?style=flat-square"/>
+Developer tools
+<img alt="Git, GitHub, VS Code and Figma" src="https://skillicons.dev/icons?i=git,github,vscode,figma&theme=dark"/>
+<br/>
+<sub>Currently exploring GitHub Actions and CI/CD.</sub></div>✦ Milestones & recognition
+Achievement	Recognition
+🥇 Snowscript Winter of Code '26	Rank 1
+🏅 Flipkart GRiD 8.0	Semi-finalist
+🏅 Google Big Code '26	Top 1,500
+🚀 Hackground India	Top 17 / 1,200+
+💡 NSUT Hackathon	Top 10 finalist
+🇮🇳 Smart India Hackathon	Top 50 at IGDTUW
+💻 LeetCode	400+ problems solved
+✦ GitHub in motion
 <div align="center">
+  <img alt="GitHub statistics" height="170" src="https://github-readme-stats.vercel.app/api?username=Khushisgh01&show_icons=true&hide_border=true&bg_color=171329&title_color=C4B5FD&icon_color=F0ABFC&text_color=E9E4F5&ring_color=A78BFA"/>
+  <img alt="Most used public repository languages" height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Khushisgh01&layout=compact&hide_border=true&bg_color=171329&title_color=C4B5FD&text_color=E9E4F5"/>
+  <br/><br/>
+  <img width="95%" alt="GitHub contribution streak" src="https://streak-stats.demolab.com?user=Khushisgh01&hide_border=true&background=171329&ring=A78BFA&fire=F0ABFC&currStreakLabel=C4B5FD&sideLabels=C4B5FD&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=C9BFE1"/>
+  <br/><br/>
+  <img width="95%" alt="GitHub contribution activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=Khushisgh01&bg_color=171329&color=C4B5FD&line=A78BFA&point=F0ABFC&area=true&hide_border=true&custom_title=Contribution%20Activity"/>
+</div><div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Khushisgh01/Khushisgh01/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Khushisgh01/Khushisgh01/output/github-contribution-grid-snake.svg" />
-    <img alt="Snake animation" src="https://raw.githubusercontent.com/Khushisgh01/Khushisgh01/output/github-contribution-grid-snake-dark.svg" width="100%"/>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Khushisgh01/Khushisgh01/output/github-contribution-grid-snake-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Khushisgh01/Khushisgh01/output/github-contribution-grid-snake.svg"/>
+    <img width="100%" alt="Animated GitHub contribution grid" src="https://raw.githubusercontent.com/Khushisgh01/Khushisgh01/output/github-contribution-grid-snake.svg"/>
   </picture>
-</div>
+</div>✦ Beyond code
+Role	Community
+DSA Mentor	Google Developer Groups, IGDTUW
+Mentor	Codess.Cafe
+Technical Core Team Member · 2025–Present	Techneeds, IGDTUW
+Content Team Coordinator · 2024–2025	Finivesta, IGDTUW
+I enjoy mentoring fellow students, organizing technical workshops, and helping build collaborative learning communities.
+<div align="center">Let's build something meaningful.
+  <a href="https://www.linkedin.com/in/khushi-260785323/"><img alt="Connect on LinkedIn" src="https://img.shields.io/badge/Connect_on_LinkedIn-51408A?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="mailto:khushisarrojj@gmail.com"><img alt="Get in touch" src="https://img.shields.io/badge/Get_in_touch-211B36?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/colored.png" width="100%">
+  
 
-<!-- ═══════════════════════════════════════════ -->
-<!--  TROPHIES                                    -->
-<!-- ═══════════════════════════════════════════ -->
 
-## 🏆 Achievement Unlocked
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Khushisgh01&theme=matrix&no-frame=true&no-bg=true&column=7&margin-w=8" width="95%" alt="Trophies"/>
-</div>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/🥇_Snowscript_WoC_'26-RANK_1-00ff41?style=for-the-badge&labelColor=0d0d0d" />
-  <img src="https://img.shields.io/badge/Flipkart_Grid_8.0-SEMI_FINALIST-39ff14?style=for-the-badge&labelColor=0d0d0d" />
-  <img src="https://img.shields.io/badge/Google_Big_Code_'26-TOP_1500-00ff41?style=for-the-badge&labelColor=0d0d0d" />
-</p>
-<p align="center">
-  <img src="https://img.shields.io/badge/Hackground_India-TOP_17_of_1200%2B-39ff14?style=for-the-badge&labelColor=0d0d0d" />
-  <img src="https://img.shields.io/badge/Smart_India_Hackathon-TOP_50_%40_IGDTUW-00ff41?style=for-the-badge&labelColor=0d0d0d" />
-  <img src="https://img.shields.io/badge/LeetCode-400%2B_Problems_Solved-39ff14?style=for-the-badge&labelColor=0d0d0d" />
-</p>
-
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/colored.png" width="100%">
-
-<!-- ═══════════════════════════════════════════ -->
-<!--  POSITIONS OF RESPONSIBILITY                 -->
-<!-- ═══════════════════════════════════════════ -->
-
-## 🎖️ Positions of Responsibility
-
-| Role | Organization | Duration |
-|---|---|---|
-| Technical Core Team Member | Techneeds, IGDTUW | 2025 – Present |
-| Content Team Coordinator | Finivesta, IGDTUW | 2024 – 2025 |
-
-- **Techneeds** — Orchestrated technical workshops with 150+ attendees; contributed to development & maintenance of the society's official website.
-- **Finivesta** — Curated financial literacy content for students, growing social media engagement and reach via targeted campaigns.
-
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/colored.png" width="100%">
-
-<!-- ═══════════════════════════════════════════ -->
-<!--  LEETCODE (fill in handle to enable)         -->
-<!-- ═══════════════════════════════════════════ -->
-
-<!-- Uncomment and set your LeetCode username to enable this section
-## ⚔️ LeetCode Grind
-
-<div align="center">
-  <img src="https://leetcard.jacoblin.cool/YOUR_LEETCODE_USERNAME?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode Stats"/>
-</div>
-
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/colored.png" width="100%">
--->
-
-<!-- ═══════════════════════════════════════════ -->
-<!--  CONNECT                                     -->
-<!-- ═══════════════════════════════════════════ -->
-
-## 📡 Connect With Me
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/khushi-260785323/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d0d0d" />
-  </a>
-  <a href="mailto:khushisarrojj@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0d0d0d" />
-  </a>
-</p>
-
-<!-- Extra links — uncomment once handles/URLs are set
-  <a href="https://khushi-s-portfolio-1kgv.vercel.app/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-00ff41?style=for-the-badge&logo=About.me&logoColor=0d0d0d" />
-  </a>
-  <a href="https://leetcode.com/YOUR_HANDLE" target="_blank">
-    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=0d0d0d" />
-  </a>
-  <a href="https://codolio.com/profile/YOUR_HANDLE" target="_blank">
-    <img src="https://img.shields.io/badge/Codolio-00ff41?style=for-the-badge&logoColor=0d0d0d&labelColor=0d0d0d" />
-  </a>
--->
-
-<div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" width="70%" alt="Dev Quote"/>
-</div>
-
-<!-- ============ FOOTER ============ -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,50:00ff41,100:0d0d0d&height=120&section=footer&animation=twinkling" width="100%"/>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=12&pause=1200&color=00FF4188&center=true&vCenter=true&width=600&lines=%3E+You+scrolled+all+the+way+down.+Respect.+%F0%9F%A4%9D;%3E+CGPA+9.62+%2B+DRDO+%2B+GAIL+%2B+shipping+real+projects+%3D+she's+built+different;%3E+Now+go+star+one+of+my+repos+%E2%AD%90;%3E+Made+with+%E2%9D%A4%EF%B8%8F%2C+Java%2C+and+way+too+much+chai+%E2%98%95" alt="Footer Typing" />
-</p>
+<sub>Always curious. Always learning. Always building.</sub>
+  <img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&height=105&color=0:B58AF5,50:51408A,100:171329&section=footer"/></div>
