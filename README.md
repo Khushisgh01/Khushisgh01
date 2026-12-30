@@ -80,13 +80,13 @@ principles:
 </tr>
 <tr>
 <td align="center"><img alt="IGDTUW" height="29" src="https://img.shields.io/badge/IGDTUW-BE6B9F?style=for-the-badge"/></td>
-<td><b>Full-Stack AI Intern</b> · Summer 2025<br/>Built an AI-powered mental wellness platform using React and Groq API-powered sentiment analysis.</td>
+<td><b>Full-Stack AI Intern</b> · Summer 2025<br/>Built an AI-powered mental wellness platform with 5+ features using React and Groq API-powered sentiment analysis.</td>
 </tr>
 </table>
 
 <div align="center">
 
-| **20,000+** | **35+** | **9.62/10** | **400+** |
+| **20,000+** | **35+** | **9.62/10** | **500+** |
 | :---: | :---: | :---: | :---: |
 | Images evaluated | Compliance checks | CGPA | LeetCode problems |
 
@@ -100,7 +100,7 @@ principles:
 
 ### 🧠 MindfulSpace
 
-AI-powered mental wellness dashboard with mood journaling, guided exercises and sentiment analysis.
+AI-powered mental wellness dashboard with 5+ features, including mood journaling, guided exercises, crisis support and sentiment analysis.
 
 <img alt="React and JavaScript" src="https://skillicons.dev/icons?i=react,js&theme=dark"/>
 
@@ -197,24 +197,17 @@ Exploring real-world codebases, identifying bugs and learning through community 
 
 | Milestone | Recognition |
 |:---|:---|
-| 🥇 Snowscript Winter of Code '26 | **Rank 1** |
-| 🏅 Flipkart GRiD 8.0 | Semi-finalist |
-| 🏅 Google Big Code '26 | Top 1,500 |
-| 🚀 Hackground India | Top 17 / 1,200+ |
+| 🥇 Snowscript Winter of Code '26 | **1st among all contributors** · GDG IGDTUW |
+| 🏅 Flipkart GRiD 8.0 | **Semi-finalist** · National-level hackathon |
+| 🏅 Google Big Code '26 | **Top 1,500** · National-level coding challenge |
+| 🚀 Hackground India 2k25 | **Top 17** among 1,200+ participants · Led a team of 4 |
 | 💡 NSUT Hackathon | Top 10 finalist |
-| 🇮🇳 Smart India Hackathon | Top 50 at IGDTUW |
-| 💻 LeetCode | 400+ problems solved |
+| 🇮🇳 Smart India Hackathon 2025 | **Top 50 teams** · IGDTUW internal selection |
+| 💻 DSA proficiency · LeetCode | **500+** problems solved |
 
-## ✦ GitHub in motion
+## ✦ My contribution snake
 
 <div align="center">
-
-<img alt="GitHub statistics" height="165" src="https://github-readme-stats.vercel.app/api?username=Khushisgh01&show_icons=true&hide_border=true&bg_color=171329&title_color=D8B4FE&icon_color=F0ABFC&text_color=E9E4F5&ring_color=A78BFA"/>
-<img alt="Most used public repository languages" height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Khushisgh01&layout=compact&hide_border=true&bg_color=171329&title_color=D8B4FE&text_color=E9E4F5"/>
-
-<img alt="GitHub contribution streak" width="92%" src="https://streak-stats.demolab.com?user=Khushisgh01&hide_border=true&background=171329&ring=A78BFA&fire=F0ABFC&currStreakLabel=D8B4FE&sideLabels=D8B4FE&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=C9BFE1"/>
-
-<img alt="GitHub contribution graph" width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Khushisgh01&bg_color=171329&color=D8B4FE&line=B78CF4&point=F0ABFC&area=true&hide_border=true&custom_title=Contribution%20Activity"/>
 
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Khushisgh01/Khushisgh01/output/github-contribution-grid-snake-dark.svg"/>
